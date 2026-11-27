@@ -19,8 +19,36 @@ If good vend out the drink
 If power is lost refund the money 
 Update Payment ledger if transaction is successful over cell connection
 
-
 Characteristics:
+Fault tolerance
+Reliability
+Recoverability
+Extensibility
 
+System Flow - Logical Components:
+Display View to see drink selection and buttons
+Press a button to select a drink
+Show cost and wait for payment
+Allow coins, bills or IC card payment or CC 
+Process payment, give change or show error
+If good vend out the drink
+If power is lost refund the money 
+Update Payment ledger if transaction is successful over cell connection
+
+Menu View
+    - Get data for drinks
+    - Show list of drink selection
+Ordering
+    - Selecting which drinks to get
+    - Show cost
+    - Customer pay scene
+Payment Processing
+    - What form of payment
+    - Transaction logic, if too much give change, if not enough show that
+    - Payment error then show that too
+Refund 
+    - If power lost refund the money
+Payment Ledger
+    - Update payment ledger
 
 
