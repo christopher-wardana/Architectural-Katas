@@ -51,4 +51,9 @@ Refund
 Payment Ledger
     - Update payment ledger
 
+Plan:
+1.) L1 C4 diagram
+2.) Interate 
+3.) Bounded context
+4.) C4 L2 and L3
 
